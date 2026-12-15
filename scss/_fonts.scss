@@ -1,3 +1,5 @@
+@use "sass:list";
+
 // =============================================================
 //  FONT (ospitati nel sito, non su Google Fonts)
 //  Alegreya + Alegreya Sans, licenza SIL Open Font License.
@@ -31,5 +33,5 @@ $font-locali: (
 );
 
 @each $file, $dati in $font-locali {
-  @include font-locale(nth($dati, 1), $file, nth($dati, 2), nth($dati, 3));
+  @include font-locale(list.nth($dati, 1), $file, list.nth($dati, 2), list.nth($dati, 3));
 }

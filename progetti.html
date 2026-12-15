@@ -8,14 +8,14 @@
   <meta name="author" content="Roberto Gregori">
 
   <!-- Open Graph: come appare la pagina quando la condividi su LinkedIn, WhatsApp, Facebook -->
-  <link rel="canonical" href="https://robertogregori.github.io/sito-personale/progetti.html">
+  <link rel="canonical" href="https://robertogregori.github.io/progetti.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="Roberto Gregori">
   <meta property="og:title" content="Progetti di Roberto Gregori: finanza, web e AI">
   <meta property="og:description" content="Bilancio Parlante e Tredici: problemi reali della finanza d’impresa, risolti con il web.">
-  <meta property="og:url" content="https://robertogregori.github.io/sito-personale/progetti.html">
-  <meta property="og:image" content="https://robertogregori.github.io/sito-personale/img/og-image.jpg">
+  <meta property="og:url" content="https://robertogregori.github.io/progetti.html">
+  <meta property="og:image" content="https://robertogregori.github.io/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Roberto Gregori davanti a un iceberg del ghiacciaio Upsala, accanto al titolo: per quarant’anni ho fatto quadrare i conti, ora li faccio parlare">
@@ -62,7 +62,11 @@
       <!-- Progetto 1 -->
       <article class="caso" id="bilancio-parlante" aria-labelledby="titolo-bilancio">
         <figure class="caso__media">
-          <img src="img/progetto-bilancio-parlante.jpg" alt="Schermata del prototipo Bilancio Parlante: indicatori di bilancio di un’azienda fittizia a sinistra, spiegazione in linguaggio semplice a destra" width="1440" height="900">
+          <picture>
+            <source type="image/avif" srcset="img/progetto-bilancio-parlante-720.avif 720w, img/progetto-bilancio-parlante-1440.avif 1440w" sizes="(min-width: 992px) 58vw, 100vw">
+            <source type="image/webp" srcset="img/progetto-bilancio-parlante-720.webp 720w, img/progetto-bilancio-parlante-1440.webp 1440w" sizes="(min-width: 992px) 58vw, 100vw">
+            <img src="img/progetto-bilancio-parlante.jpg" srcset="img/progetto-bilancio-parlante-720.jpg 720w, img/progetto-bilancio-parlante.jpg 1440w" sizes="(min-width: 992px) 58vw, 100vw" alt="Schermata del prototipo Bilancio Parlante: indicatori di bilancio di un’azienda fittizia a sinistra, spiegazione in linguaggio semplice a destra" width="1440" height="900">
+          </picture>
           <figcaption>Il prototipo: gli indicatori a sinistra, la spiegazione a destra, ogni frase collegata al suo numero.</figcaption>
         </figure>
         <div class="caso__testo">
@@ -98,7 +102,11 @@
       <!-- Progetto 2 -->
       <article class="caso caso--invertito" id="tredici" aria-labelledby="titolo-tredici">
         <figure class="caso__media">
-          <a href="progetti/tredici.html"><img src="img/progetto-tredici.jpg" alt="Cruscotto Tredici: indicatori di cassa, grafico a barre delle 13 settimane con la settimana critica in rosso, pannello dell’assistente" width="1440" height="900" loading="lazy"></a>
+          <a href="progetti/tredici.html"><picture>
+            <source type="image/avif" srcset="img/progetto-tredici-720.avif 720w, img/progetto-tredici-1440.avif 1440w" sizes="(min-width: 992px) 58vw, 100vw">
+            <source type="image/webp" srcset="img/progetto-tredici-720.webp 720w, img/progetto-tredici-1440.webp 1440w" sizes="(min-width: 992px) 58vw, 100vw">
+            <img src="img/progetto-tredici.jpg" srcset="img/progetto-tredici-720.jpg 720w, img/progetto-tredici.jpg 1440w" sizes="(min-width: 992px) 58vw, 100vw" alt="Cruscotto Tredici: indicatori di cassa, grafico a barre delle 13 settimane con la settimana critica in rosso, pannello dell’assistente" width="1440" height="900" loading="lazy">
+          </picture></a>
           <figcaption>La demo è navigabile: apri il cruscotto e prova a cambiare scenario.</figcaption>
         </figure>
         <div class="caso__testo">

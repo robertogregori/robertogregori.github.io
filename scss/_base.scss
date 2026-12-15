@@ -2,6 +2,8 @@
 //  BASE
 // =============================================================
 
+@use "sass:color";
+
 html { scroll-padding-top: 5rem; } // le ancore non finiscono sotto il menu sticky
 
 body {
@@ -92,9 +94,9 @@ img { max-width: 100%; height: auto; }
   --bs-btn-bg: #{$ghiaccio};
   --bs-btn-border-color: #{$ghiaccio};
   --bs-btn-hover-color: #{$copertina-scura};
-  --bs-btn-hover-bg: #{lighten($ghiaccio, 8%)};
-  --bs-btn-hover-border-color: #{lighten($ghiaccio, 8%)};
-  --bs-btn-active-bg: #{lighten($ghiaccio, 12%)};
+  --bs-btn-hover-bg: #{color.adjust($ghiaccio, $lightness: 8%)};
+  --bs-btn-hover-border-color: #{color.adjust($ghiaccio, $lightness: 8%)};
+  --bs-btn-active-bg: #{color.adjust($ghiaccio, $lightness: 12%)};
   --bs-btn-active-color: #{$copertina-scura};
 }
 

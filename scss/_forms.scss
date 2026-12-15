@@ -17,7 +17,8 @@
     margin-bottom: 1rem;
   }
 
-  &__lato ul {
+  // Le liste di testo hanno il rientro; l'elenco dei canali no
+  &__lato ul:not(.canali) {
     padding-left: 1.1rem;
     margin-bottom: 2rem;
   }
@@ -63,7 +64,7 @@
 
 .canali {
   list-style: none;
-  padding: 0 !important;
+  padding: 0;
   margin: 0;
   border-top: 2px solid $inchiostro;
 

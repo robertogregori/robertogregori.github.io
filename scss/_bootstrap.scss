@@ -13,6 +13,10 @@
 @import "bootstrap/scss/mixins";
 @import "bootstrap/scss/utilities";
 
+// Delle utility genero solo quelle usate nelle pagine:
+// d-flex, flex-wrap, gap-3, mt-5, mb-0, mb-5, pt-3.
+$utilities: map-get-multiple($utilities, ("display", "flex-wrap", "gap", "margin-top", "margin-bottom", "padding-top"));
+
 @import "bootstrap/scss/root";
 @import "bootstrap/scss/reboot";
 @import "bootstrap/scss/type";

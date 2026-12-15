@@ -2,7 +2,7 @@
 
 Il sito personale di Roberto Gregori, dottore commercialista, revisore legale ed ex CFO. Presenta la sua esperienza nella finanza d'impresa e i servizi che offre per progetti web e di intelligenza artificiale in ambito finanziario.
 
-**Il sito online:** https://robertogregori.github.io/sito-personale/
+**Il sito online:** https://robertogregori.github.io/
 
 ---
 
@@ -51,7 +51,7 @@ Il sito non usa JavaScript: anche il menu su smartphone e la demo funzionano sol
 ## Come è organizzata la cartella
 
 ```
-sito-personale/
+robertogregori.github.io/
 ├── index.html, progetti.html, cv.html, contatti.html, grazie.html, 404.html
 ├── progetti/     la demo Tredici
 ├── scss/         i fogli di stile scritti in Sass
